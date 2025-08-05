@@ -1,0 +1,6 @@
+{
+  "name": "Polilla Colorada AI",
+  "description": "Una aplicación web para generar capítulos de libros personalizados, con una interfaz conversacional y un modo de juego de trivia literaria, todo guiado por el personaje 'El Polilla'.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
